@@ -1,1 +1,1 @@
-console.log("hello world");
+/*Lägg till tablerow för varje objekt*/
